@@ -1,0 +1,4 @@
+interface:
+  display_name: "绿联云每周归档"
+  short_description: "每周将指定文件夹新增文件上传至绿联云，逐个校验后安全清理源文件"
+  default_prompt: "请用 $ugreen-weekly-archive 设置每周归档，先让我选择源文件夹、绿联云目标路径和执行时间。"
